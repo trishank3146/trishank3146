@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Segu Gopi Trishank 👋
 
-<!--
-**trishank3146/trishank3146** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at KL University (2027) and aspiring **Full Stack Engineer**.
 
-Here are some ideas to get you started:
+- 💻 **Stack:** React.js, Node.js, Flask, Java, REST APIs, MySQL, MongoDB
+- ⚙️ **DevOps & Cloud:** Git, Docker, Jenkins (CI/CD), Linux, AWS Certified Cloud Practitioner
+- 🚀 Founder of Amruth Honey, a direct-to-customer business
+- 📫 segugopi@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+- **Smart IT Support Ticket Classifier**: React + Flask + MySQL app with ML-based ticket categorisation
+- **Automated CI/CD Pipeline**: Jenkins + Docker build-and-deploy pipeline
+- **Telecom Customer Churn Dashboard**: SQL + Python + Power BI analysis
